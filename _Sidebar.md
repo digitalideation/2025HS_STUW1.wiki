@@ -1,6 +1,6 @@
 <a href="https://github.com/digitalideation/2025HS_STUW1/wiki">Projektbriefing</a><br/><br/>
   Inhalte Konzeption & Design
-  <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Inspirationsquellen">Inspirationsquellen</a></li>
+  <li><a href="#">Inspirationsquellen</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Methoden-und-Tools-zur-Ideenfindung">Methoden und Tools zur Ideenfindung</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Projektmanagement-%E2%80%93-Methoden-&-Modelle">Projektmanagement-Methoden in der Software-Entwicklung</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Figma-Einf%C3%BChrung-f%C3%BCr-Designer:innen">Webdesign Fundamentals 1/2: Figma Einführung für Designer*innen</a></li>
