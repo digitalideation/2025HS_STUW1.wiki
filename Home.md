@@ -1,1 +1,148 @@
-Welcome to the 2025HS_STUW1 wiki!
+# Projektbriefing  
+## Modul: Web & Mobile Studio 1  
+
+## 🎯 Ziel des Projekts
+
+Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
+
+- **gestalterisch überzeugt**  
+- **technisch solide** umgesetzt ist  
+- einen **realen oder erfundenen Use Case** adressiert  
+- als MVP **veröffentlicht** wird
+
+Das Projekt ist eure Spielwiese für digitales Gestalten, technologische Neugier und produktorientiertes Denken.
+
+
+## 🧳 Projektinhalt & Anforderungen
+
+Euer Projekt soll eine **Webapplikation** sein, die:
+
+1. **ein konkretes Bedürfnis** anspricht (Alltag, Kultur, Gesellschaft, Kunst, Bildung, etc.)  
+2. auf eine **innovative User Experience** setzt, mit Fokus auf:
+   - visuelle Gestaltung  
+   - Interaktionsdesign  
+   - intuitive Benutzerführung  
+3. **eine (oder mehrere) AI-Funktionalität(en) integriert**, z. B. von Open AI
+
+
+## 🤖 AI-Komponente (Pflicht)
+
+Euer Projekt **muss** mindestens eine AI-Funktion beinhalten. Beispiele:
+
+| Funktion              | API-Vorschläge (Beispiele)                      |
+|-----------------------|-------------------------------------------------|
+| Chatbot               | OpenAI GPT, Google PaLM, Hugging Face          |
+| Textverarbeitung      | Hugging Face, Cohere, OpenAI                   |
+| Bildgenerierung       | DALL·E, Stability AI, Hugging Face             |
+| Bildanalyse           | Google Vision AI, Azure Computer Vision        |
+| Sprachsynthese        | Google Text-to-Speech, ElevenLabs, Amazon Polly |
+
+Die Integration kann funktional, experimentell oder gestalterisch-interpretativ sein – **entscheidend ist der kreative und eigenständige Umgang mit KI**.
+
+
+## 💡 Anwendungsbeispiele
+
+- Ein **Grusskartengenerator** welcher aufgrund von User-Inputs individuelle Bilder generiert und versendet.
+- Ein **Kalorienrechner** mit dem die User Bilder von Gerichten hochladen und so die im Gericht enthaltenen Kalorien errechnen können.
+- …
+
+
+
+## 📋 Konzeptionelle Anforderungen
+
+Erstellung eines inhaltlichen und funktionalen Konzepts, das die inhaltliche Idee (Thema, Fragestellung, Zielgruppe, Story etc.), die Kernfunktionalitäten sowie die Benutzerführung der Webapplikation beschreibt (technisches Konzept, Architektur, Technologien etc.).
+
+Bestandteile Dokumentation:
+
+- Projekttitel (Arbeitstitel, Fragestellung, 250-300 Wörter zur Idee, Was wollt ihr machen? Was interessiert euch daran? Wo verortet ihr das Projekt?)
+- Inhalte, Story, Datensätze
+- visuelle Referenzen, Skizzen, Tests mit API,
+- Projektarchitektur mit Diagramm
+- Requirementsanalyse (User Stories, FR, NFR)
+
+
+## 🔧 Technische Anforderungen
+
+**Pflicht:**
+- Frontend als **Single Page Application (SPA)** mit HTML, CSS, JavaScript (Frameworks erlaubt, z. B. Vue, React)
+- Integration einer AI-API
+
+**Optional (je nach Zielsetzung):**
+- Backend (Node, Express, Firebase, Supabase etc.)
+- Datenbank (z. B. MongoDB, SQLite, Firestore)
+- User Authentifizierung
+- CMS-Anbindung (z. B. Sanity, Contentful)
+- Mobile-optimiertes Layout oder Progressive Web App
+
+
+## 🎨 Gestalterische Anforderungen
+
+- Iterativer Designprozess (Skizzen/Wireframes, diverse Entwürfe)
+- Visuell und interaktiv überzeugendes User Interface  
+- Konsistentes Designsystem (Typografie, Farbe, Komponenten, Layout, Animation) 
+- Responsives Design
+
+
+## 🧩 Arbeitsweise & Organisation
+
+- Projektarbeit in **interdisziplinären Teams** (Design + Informatik)
+- Agile Methoden empfohlen (Scrum, Kanban, Iterationen)
+- Git-Entwicklungsumgebung und -workflow  
+- Wöchentliche Check-ins und Zwischenpräsentationen  
+- Dokumentation in Form eines Design- & Tech-Dossiers
+
+
+## 🚀 Präsentationen
+Ihr präsentiert euren Prozess in drei Phasen:
+
+- Konzeptpräsentation nach Abschluss der Konzeptphase
+- Zwischenpräsentation während der Umsetzung
+- Abschlusspräsentation nach Abschluss des Projekts
+
+Die Termine sind der Agenda zu entnehmen.
+
+---
+
+# Vorgehensweise
+
+## Ideenfindung und Konzeption
+- Brainstormt mögliche Anwendungen und definiert, welche AI-Services ihr benutzen wollt
+- Definiert die Zielgruppe, den Nutzen und die Hauptfunktionen eurer Anwendung (User-Stories)
+- Erstellt ein Konzeptdokument, das die Idee, die AI-Funktion, die Benutzerführung und die technische Architektur beschreibt
+
+## Design
+- Erstellt Moodboards um den Look & Feel des UIs festzulegen.
+- Entwickelt Mockups der Benutzeroberfläche, um eure Ideen visuell zu testen und zu verfeinern.
+- Legt eine Komponentenbibliothek in Figma an, wo ihr die Styles eurer interaktiven Komponenten und deren verschiedenen States definiert.
+- Entwickelt/gestaltet auf Basis der Bibliothek sämtliche relevanten Ansichten und Layouts (Views) eures User Interfaces (UI).
+
+## Entwicklung
+- Setzt die Webapplikation mit aktuellen Webtechnologien gemäß Konzept & Design um.
+- Testet die Applikation kontinuierlich, um sicherzustellen, dass alle Funktionen einwandfrei arbeiten.
+
+## Abschlusspräsentation
+Präsentiert eure Applikation vor der Gruppe. Erläutert die Idee, das Konzept und den Prozess der Umsetzung. Geht dabei auch auf die Herausforderungen ein, die ihr während des Projekts gemeistert habt.
+
+[10 Tipps für eine gute Projektpräsentation](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view) von Andres
+
+
+## 📌 Abgabe
+
+### **Endabgabe:**
+- Funktionierendes MVP (online)
+- Design Files (Figma)  
+- Projektdokumentation
+- Präsentation 
+
+
+## 📅 Projektphasen
+
+| Woche | Phase                          |
+|-------|---------------------------------|
+| 1–2   |        |
+| 3–4   |        |
+| 5–8   |        |
+| 9–10  |        |
+| 11    |        |
+| 12    |        |
+
