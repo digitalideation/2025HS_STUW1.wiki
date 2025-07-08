@@ -1,4 +1,3 @@
-# Projektbriefing  
 ## Modul: Web & Mobile Studio 1  
 
 ## 🎯 Ziel des Projekts
