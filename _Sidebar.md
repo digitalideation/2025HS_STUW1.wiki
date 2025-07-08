@@ -1,4 +1,4 @@
-<a href="https://github.com/digitalideation/studio_web1_2024/wiki">Projektbriefing</a><br/><br/>
+<a href="https://github.com/digitalideation/2025HS_STUW1/wiki">Projektbriefing</a><br/><br/>
   Inhalte Konzeption & Design
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Inspirationsquellen">Inspirationsquellen</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Methoden-und-Tools-zur-Ideenfindung">Methoden und Tools zur Ideenfindung</a></li>
