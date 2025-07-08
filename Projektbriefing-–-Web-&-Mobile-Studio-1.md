@@ -1,5 +1,3 @@
-## Modul: Web & Mobile Studio 1  
-
 ## 🎯 Ziel des Projekts
 
 Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
