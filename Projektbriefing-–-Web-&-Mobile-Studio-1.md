@@ -1,3 +1,8 @@
+## 📚 Lernziele
+- Studierende können ihre kreativen Ideen umsetzen und als funktionierende Webapps publizieren
+- Studierende kennen aktuelle Webtechnologien und können diese zielorientiert einsetzen
+- Studierende verfügen über vertiefte Kenntnisse in einem JavaScript-Framework
+
 ## 🎯 Ziel des Projekts
 
 Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
@@ -63,7 +68,7 @@ Bestandteile Dokumentation:
 
 **Pflicht:**
 - Frontend als Single Page Application (SPA)
-- Technologien: JavaScript-Framework (Nuxt [Vue] oder Next [React]), CSS-Framwork (TailwindCSS), HTML
+- Technologien: JavaScript-Framework (Nuxt [Vue]), CSS-Framwork (TailwindCSS), HTML
 - Integration einer AI-API
 - Reponsive Design
 - Deployment (Vercel, Netlify, VPS)
@@ -138,22 +143,21 @@ Präsentiert eure Applikation vor der Gruppe. Erläutert die Idee, das Konzept u
 
 ---
 
-## 🤖 Didaktik & Inhalt Technik
+## 🤖 Didaktik & Inhalt & Offene Fragen Technik
 
 ### Inhalte
 - Vertiefung JavaScript-Framework (Nuxt)
-- Zudem Querschnitt über verschiedene Technologien (Cloud vs. VPS, verschiedene Datenbanksysteme etc.)
-- Testing / Debugging
+- Zudem Querschnitt über verschiedene Technologien (siehe technische Anforderungen oben --> Cloud vs. VPS, verschiedene Datenbanksysteme etc.)
+- Fokus zudem auf Testing (wenn mit AI programmiert werden soll)
 
 ### Wie wird programmiert?
-- Fokus auf Programmierung mit AI (Copilot, Cursor ...) 
-- In welcher Tiefe soll Code vermittelt werden?
-- Anwendungsorientiertes Modul --> Ziel ist die funktionierende Webapp
+- Fokus auf Architektur (welche Technologien verwende ich) & Programmierung mit AI (Copilot, Cursor ...) 
+- In welcher Tiefe soll Code noch vermittelt werden? (Syntax?)
+- Anwendungsorientiertes Modul --> Ziel ist die funktionierende Webapp (Erfolgserlebnis)
 
 ### Didaktik
 - Inputs (Frontal)
 - Code-Alongs
 - Code-Reviews
-- Welche Rolle spielt AI beim Programmieren?  --> Fokus auf Architektur legen, weniger auf Syntax
-
+- Übungen
 
