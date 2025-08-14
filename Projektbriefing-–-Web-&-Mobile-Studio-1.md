@@ -28,21 +28,22 @@ Euer Projekt **muss** mindestens eine AI-Funktion beinhalten. Beispiele:
 
 | Funktion              | API-Vorschläge (Beispiele)                      |
 |-----------------------|-------------------------------------------------|
-| Chatbot               | OpenAI GPT, Google PaLM, Hugging Face          |
-| Textverarbeitung      | Hugging Face, Cohere, OpenAI                   |
-| Bildgenerierung       | DALL·E, Stability AI, Hugging Face             |
+| Chatbot               | OpenAI ChatGPT, Google Gemini                   |
+| Textverarbeitung      | Hugging Face, OpenAI                           |
+| Bildgenerierung       | OpenAI Image API, Stability AI, Hugging Face             |
 | Bildanalyse           | Google Vision AI, Azure Computer Vision        |
 | Sprachsynthese        | Google Text-to-Speech, ElevenLabs, Amazon Polly |
 
 Die Integration kann funktional, experimentell oder gestalterisch-interpretativ sein – **entscheidend ist der kreative und eigenständige Umgang mit KI**.
 
+[OpenAI API Playground](https://ai.crazy-internet.ch/index.html)
 
 ## 💡 Anwendungsbeispiele
 
 - Ein **Grusskartengenerator** welcher aufgrund von User-Inputs individuelle Bilder generiert und versendet.
 - Ein **Kalorienrechner** mit dem die User Bilder von Gerichten hochladen und so die im Gericht enthaltenen Kalorien errechnen können.
+- Eine **AI Journaling** Web-App
 - …
-
 
 
 ## 📋 Konzeptionelle Anforderungen
@@ -61,15 +62,19 @@ Bestandteile Dokumentation:
 ## 🔧 Technische Anforderungen
 
 **Pflicht:**
-- Frontend als **Single Page Application (SPA)** mit HTML, CSS, JavaScript (Frameworks erlaubt, z. B. Vue, React)
+- Frontend als Single Page Application (SPA)
+- Technologien: JavaScript-Framework (Nuxt [Vue] oder Next [React]), CSS-Framwork (TailwindCSS), HTML
 - Integration einer AI-API
+- Reponsive Design
+- Deployment (Vercel, Netlify, VPS)
 
 **Optional (je nach Zielsetzung):**
-- Backend (Node, Express, Firebase, Supabase etc.)
-- Datenbank (z. B. MongoDB, SQLite, Firestore)
+- Backend (Serverless (Cloud) vs. Self-Hosted (VPS) -> Node, PHP, AWS, Google Cloud ...)
+- Datenbank (Postgres, MongoDB, SQLite, Supabase)
 - User Authentifizierung
-- CMS-Anbindung (z. B. Sanity, Contentful)
-- Mobile-optimiertes Layout oder Progressive Web App
+- CMS-Anbindung (Sanity, Contentful)
+- Progressive Web App
+- Payment Gateways (Stripe), Marketing, Analytics
 
 
 ## 🎨 Gestalterische Anforderungen
@@ -96,7 +101,7 @@ Ihr präsentiert euren Prozess in drei Phasen:
 - Zwischenpräsentation während der Umsetzung
 - Abschlusspräsentation nach Abschluss des Projekts
 
-Die Termine sind der Agenda zu entnehmen.
+Die Termine sind der [Agenda](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?usp=sharing) zu entnehmen.
 
 ---
 
@@ -114,7 +119,7 @@ Die Termine sind der Agenda zu entnehmen.
 - Entwickelt/gestaltet auf Basis der Bibliothek sämtliche relevanten Ansichten und Layouts (Views) eures User Interfaces (UI).
 
 ## Entwicklung
-- Setzt die Webapplikation mit aktuellen Webtechnologien gemäß Konzept & Design um.
+- Setzt die Webapplikation mit aktuellen Webtechnologien gemäss Konzept & Design um.
 - Testet die Applikation kontinuierlich, um sicherzustellen, dass alle Funktionen einwandfrei arbeiten.
 
 ## Abschlusspräsentation
@@ -131,15 +136,24 @@ Präsentiert eure Applikation vor der Gruppe. Erläutert die Idee, das Konzept u
 - Projektdokumentation
 - Präsentation 
 
+---
 
-## 📅 Projektphasen
+## 🤖 Didaktik & Inhalt Technik
 
-| Woche | Phase                          |
-|-------|---------------------------------|
-| 1–2   |        |
-| 3–4   |        |
-| 5–8   |        |
-| 9–10  |        |
-| 11    |        |
-| 12    |        |
+### Inhalte
+- Vertiefung JavaScript-Framework (Nuxt)
+- Zudem Querschnitt über verschiedene Technologien (Cloud vs. VPS, verschiedene Datenbanksysteme etc.)
+- Testing / Debugging
+
+### Wie wird programmiert?
+- Fokus auf Programmierung mit AI (Copilot, Cursor ...) 
+- In welcher Tiefe soll Code vermittelt werden?
+- Anwendungsorientiertes Modul --> Ziel ist die funktionierende Webapp
+
+### Didaktik
+- Inputs (Frontal)
+- Code-Alongs
+- Code-Reviews
+- Welche Rolle spielt AI beim Programmieren?  --> Fokus auf Architektur legen, weniger auf Syntax
+
 
