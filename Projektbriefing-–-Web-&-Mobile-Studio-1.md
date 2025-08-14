@@ -78,6 +78,7 @@ Bestandteile Dokumentation:
 - Datenbank (Postgres, MongoDB, SQLite, Supabase)
 - User Authentifizierung
 - CMS-Anbindung (Sanity, Contentful)
+- Web-Scraping & Big Data
 - Progressive Web App
 - Payment Gateways (Stripe), Marketing, Analytics
 
@@ -148,7 +149,7 @@ Präsentiert eure Applikation vor der Gruppe. Erläutert die Idee, das Konzept u
 ### Inhalte
 - Vertiefung JavaScript-Framework (Nuxt)
 - Zudem Querschnitt über verschiedene Technologien (siehe technische Anforderungen oben --> Cloud vs. VPS, verschiedene Datenbanksysteme etc.)
-- Fokus zudem auf Testing (wenn mit AI programmiert werden soll)
+- Fokus zudem auf Modularisierung, Testing (E2E), Debugging, Code-Verständnis, Version Control, Sicherheit  (DB) (wenn mit AI programmiert werden soll)
 
 ### Wie wird programmiert?
 - Fokus auf Architektur (welche Technologien verwende ich) & Programmierung mit AI (Copilot, Cursor ...) 
