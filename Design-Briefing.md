@@ -6,7 +6,7 @@ Euer Ziel ist es nicht, ein möglichst benutzerfreundliches Standardprodukt zu b
 
 ## 📋  Aufgabe
 
-- Entwerft eine vollständig funktionsfähige, aber konzeptionell experimentelle Webapplikation (Prototyp-Qualität ausreichend).
+- Entwerft eine vollständig funktionsfähige, aber konzeptionell experimentelle Webapplikation (MVP).
 - Bricht mit bestehenden UI-/UX-Konventionen und gestaltet alternative, poetische, verspielte oder radikal minimalistische Interaktionen.
 - Entwickelt eine eigene visuelle Sprache, die nicht an ein bestehendes Design Framework oder bekannte Webframeworks angelehnt ist (Material Design etc.).
 - Hinterfragt gängige Navigations- und Informationsarchitekturen.
