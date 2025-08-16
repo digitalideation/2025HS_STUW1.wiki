@@ -20,10 +20,7 @@ Das Projekt ist eure Spielwiese für digitales Gestalten, technologische Neugier
 Euer Projekt soll eine **Webapplikation** sein, die:
 
 1. **ein konkretes Bedürfnis** anspricht (Alltag, Kultur, Gesellschaft, Kunst, Bildung, etc.)
-2. auf eine **innovative User Experience** setzt, mit Fokus auf:
-   - visuelle Gestaltung
-   - Interaktionsdesign
-   - intuitive Benutzerführung
+2. auf eine **innovative User Experience** setzt
 3. **eine (oder mehrere) AI-Funktionalität(en) integriert**
 
 ## 🤖 AI-Komponente (Pflicht)
