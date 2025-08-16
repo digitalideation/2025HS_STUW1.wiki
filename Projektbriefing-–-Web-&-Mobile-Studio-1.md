@@ -8,7 +8,7 @@
 
 Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
 
-- gestalterisch überzeugt
+- gestalterisch überzeugt ([Designbriefing](url))
 - technisch solide umgesetzt ist
 - einen realen ~~oder erfundenen~~ Use Case adressiert
 - als MVP veröffentlicht wird
