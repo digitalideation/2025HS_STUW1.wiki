@@ -79,9 +79,9 @@ Bestandteile Dokumentation:
 ## 🎨 Gestalterische Anforderungen
 
 - Iterativer Designprozess (Skizzen/Wireframes, diverse Entwürfe)
-- Visuell und interaktiv überzeugendes User Interface
-- Konsistentes Designsystem (Typografie, Farbe, Komponenten, Layout, Animation)
-- Responsives Design
+- Visuell und interaktiv innovatives User Interface
+- Inhaltlich/konzeptionell begründete Designentscheidungen
+- Responsives Verhalten
 
 ## 🧩 Arbeitsweise & Organisation
 
