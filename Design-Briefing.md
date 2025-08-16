@@ -15,5 +15,5 @@ Euer Ziel ist es nicht, ein möglichst benutzerfreundliches Standardprodukt zu b
 
 - **Gestalterische Innovation:** Mindestens ein zentrales Gestaltungselement (Layout, Interaktion, Typografie, Animation, Farbdramaturgie etc.) muss neuartig, überraschend oder provozierend sein.
 - **Experimentelle Interaktion:** Nutzer:innen sollen nicht nur „klicken“ – Sie dürfen scrollen, ziehen, verschieben, umformen, hören, fühlen (haptische Feedback-Simulationen), etc.
-- **Konzeptbegründung:** Ihre formalen Entscheidungen müssen aus einer inhaltlichen Idee heraus entstehen.
+- **Konzeptbegründung:** Eure formalen Entscheidungen müssen aus einer inhaltlichen Idee heraus entstehen.
 - **Prozessdokumentation:** Skizzen, Moodboards, Wireframes, Prototypen, Fehlversuche und Iterationen dokumentieren.
