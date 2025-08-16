@@ -2,7 +2,7 @@
 **Das Web ist ein Raum voller Wiederholungen: Navigationsleisten oben, Hamburger-Menüs rechts, weiße Hintergründe, klarer Raster. Funktional, ja – aber oft visuell und konzeptionell vorhersehbar.**
 **In diesem Semester geht es darum, diese Konventionen bewusst zu hinterfragen und eine Webapplikation zu entwickeln, die gestalterisch radikal neu denkt: Was passiert, wenn Funktion und Ästhetik nicht brav in einem Korsett sitzen, sondern miteinander ringen, flirten oder sich komplett neu erfinden?**
 
-Euer Ziel ist es nicht, ein möglichst benutzerfreundliches Standardprodukt zu bauen – sondern einen digitalen Erfahrungsraum, der irritiert, inspiriert und experimentell erforscht, wie wir im Web interagieren können.
+Euer Ziel ist es, einen digitalen Erfahrungsraum zu bauen, der inspiriert, vielleicht auch irritiert und experimentell erforscht, wie wir im Web interagieren können.
 
 ## 📋  Aufgabe
 
