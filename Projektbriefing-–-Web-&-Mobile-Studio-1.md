@@ -8,7 +8,7 @@
 
 Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
 
-- gestalterisch überzeugt ([gemäss Designbriefing](https://github.com/digitalideation/2025HS_STUW1/wiki/Design-Briefing))
+- konzeptionell und gestalterisch überzeugt ([gemäss Designbriefing](https://github.com/digitalideation/2025HS_STUW1/wiki/Design-Briefing))
 - technisch solide umgesetzt ist
 - einen realen ~~oder erfundenen~~ Use Case adressiert
 - als MVP veröffentlicht wird
