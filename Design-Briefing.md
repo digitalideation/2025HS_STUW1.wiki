@@ -1,4 +1,4 @@
-## Hintergrund & Zielsetzung
+## 🎯 Hintergrund & Zielsetzung
 **Das Web ist ein Raum voller Wiederholungen: Navigationsleisten oben, Hamburger-Menüs rechts, weiße Hintergründe, klarer Raster. Funktional, ja – aber oft visuell und konzeptionell vorhersehbar.**
 **In diesem Semester geht es darum, diese Konventionen bewusst zu hinterfragen und eine Webapplikation zu entwickeln, die gestalterisch radikal neu denkt: Was passiert, wenn Funktion und Ästhetik nicht brav in einem Korsett sitzen, sondern miteinander ringen, flirten oder sich komplett neu erfinden?**
 
