@@ -22,7 +22,7 @@ Euer Ziel ist es, einen digitalen Erfahrungsraum zu bauen, der inspiriert, viell
 
 ### Form & Struktur
 
-- Was passiert, wenn „Seiten“ nicht existieren, sondern sich die gesamte Website wie eine endlose Landschaft anfühlt?
+- Was passiert, wenn «Seiten» nicht existieren, sondern sich die gesamte Website wie eine endlose Landschaft anfühlt?
 - Könnte die Startseite komplett leer sein und sich erst durch Interaktion «füllen»?
 - Was, wenn Navigation nicht durch Menüs, sondern durch physikalische Bewegungen, Geräusche oder zufällige Ereignisse geschieht?
 
