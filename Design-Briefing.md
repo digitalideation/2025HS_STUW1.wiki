@@ -14,7 +14,7 @@ Euer Ziel ist es, einen digitalen Erfahrungsraum zu bauen, der inspiriert, viell
 ## 🍒 Kernanforderungen:
 
 - **Gestalterische Innovation:** Mindestens ein zentrales Gestaltungselement (Layout, Interaktion, Typografie, Animation, Farbdramaturgie etc.) muss neuartig, überraschend oder provozierend sein.
-- **Experimentelle Interaktion:** Nutzer:innen sollen nicht nur „klicken“. Sie dürfen scrollen, ziehen, verschieben, umformen, hören, fühlen (haptische Feedback-Simulationen), etc.
+- **Experimentelle Interaktion:** Nutzer:innen sollen nicht nur «klicken». Sie dürfen scrollen, ziehen, verschieben, umformen, hören, fühlen (haptische Feedback-Simulationen), etc.
 - **Konzeptbegründung:** Eure formalen Entscheidungen müssen aus einer inhaltlichen Idee heraus entstehen.
 - **Prozessdokumentation:** Skizzen, Moodboards, Wireframes, Prototypen, Fehlversuche und Iterationen dokumentieren.
 
@@ -23,7 +23,7 @@ Euer Ziel ist es, einen digitalen Erfahrungsraum zu bauen, der inspiriert, viell
 ### Form & Struktur
 
 - Was passiert, wenn „Seiten“ nicht existieren, sondern sich die gesamte Website wie eine endlose Landschaft anfühlt?
-- Könnte die Startseite komplett leer sein und sich erst durch Interaktion „füllen“?
+- Könnte die Startseite komplett leer sein und sich erst durch Interaktion «füllen»?
 - Was, wenn Navigation nicht durch Menüs, sondern durch physikalische Bewegungen, Geräusche oder zufällige Ereignisse geschieht?
 
 ### Interaktion & Verhalten
@@ -35,7 +35,7 @@ Euer Ziel ist es, einen digitalen Erfahrungsraum zu bauen, der inspiriert, viell
 ### Ästhetik & Wahrnehmung
 
 - Wie könnte eine Website aussehen, die nicht lesbar, sondern fühlbar ist?
-- Welche Rolle spielen Zufall, Glitches oder „Fehler“ als Gestaltungsmittel?
+- Welche Rolle spielen Zufall, Glitches oder «Fehler» als Gestaltungsmittel?
 - Könnte Typografie nicht statisch sein, sondern lebendig, atmend, flüssig?
 
 ### Zeit & Rhythmus
