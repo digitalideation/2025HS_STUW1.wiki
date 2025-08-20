@@ -52,6 +52,7 @@ Erstellung eines inhaltlichen und funktionalen Konzepts, das die inhaltliche Ide
 Bestandteile Dokumentation:
 
 - Projekttitel (Arbeitstitel, Fragestellung, 250-300 Wörter zur Idee, Was wollt ihr machen? Was interessiert euch daran? Wo verortet ihr das Projekt?)
+- Zielgruppe & Bedürfnisanalyse
 - Inhalte, Story, Datensätze
 - visuelle Referenzen, Skizzen, Tests mit API,
 - Projektarchitektur mit Diagramm
