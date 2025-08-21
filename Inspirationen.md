@@ -12,4 +12,4 @@ Eine Webanwendung von der italienischen Agentur [Illo](illo.tv), die anlässlich
 Ein interaktives Projekt der internationalen Beratungsfirma [Fresh Consulting](https://www.freshconsulting.com/) das die Herausforderung von UX-Teams in der Lösungsfindung aufzeigt und illustriert. Verspielt, anregend und schön umgesetzt.
 
 * [It’s ~~not~~ violent](https://itsnotviolent.com/) <br>
-Die[SOS violence conjugale](https://sosviolenceconjugale.ca/) ist eine kanadische Non-Profit-Organisation, die anhand dieser eindrücklichen Anwendung auf gängige und subtile Formen der häuslichen Gewalt aufmerksam machen will.
+Die [SOS violence conjugale](https://sosviolenceconjugale.ca/) ist eine kanadische Non-Profit-Organisation, die anhand dieser eindrücklichen Anwendung auf gängige und subtile Formen der häuslichen Gewalt aufmerksam machen will.
