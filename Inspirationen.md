@@ -13,3 +13,16 @@ Ein interaktives Projekt der internationalen Beratungsfirma [Fresh Consulting](h
 
 * [It’s ~~not~~ violent](https://itsnotviolent.com/) <br>
 Die [SOS violence conjugale](https://sosviolenceconjugale.ca/) ist eine kanadische Non-Profit-Organisation, die anhand dieser eindrücklichen Anwendung auf gängige subtile Formen der häuslichen Gewalt aufmerksam machen will.
+
+* [Weird Christmas](http://christmas.rogue.studio/) <br>
+Kleiner aber feiner Weihnachtskarten-Generator von [Rogue Studio](https://rogue.studio/) mit schrägen Motiven aus vergangenen Zeiten.
+
+### Net Artists
+
+* [Rafael Rozendaal](https://www.newrafael.com/internet/) <br>
+Bildender Künstler (BRA/NL), gilt als Pionier in Internet Art
+
+* [Zach Lieberman](http://zach.li/) <br>
+Künstler, Designer und Dozent aus den USA
+
+Interessantes Beispiel: [Land Lines](https://lines.chromeexperiments.com/)
