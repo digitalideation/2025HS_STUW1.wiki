@@ -27,8 +27,30 @@ Künstler, Designer und Dozent aus den USA
 
 Interessantes Beispiel: [Land Lines](https://lines.chromeexperiments.com/)
 
+### Data Visualization
+
+**[The Pudding](https://pudding.cool/)**
+
+Unzählige, datenbasierte, visuelle Essays und humoristische Webanwendungen Z.B:
+
+- [AI attempt to make a data driven story](https://pudding.cool/2024/07/ai)
+- [Visualization of how much each person is talking in Google Meet](https://chrome.google.com/webstore/detail/pass-the-mic/pjhefpcmnfnepcpcgbjgnphmpalihbhl) (Browser Extension)
+- [How bad is your streaming music](https://pudding.cool/2021/10/judge-my-music/)
+
+Aber auch spannende Beiträge zum Thema Ideation/Design/Storytelling:
+
+How to make dope shit…
+- [Part 1: Working with data](https://pudding.cool/process/how-to-make-dope-shit-part-1/)
+- [Part 2: Design](https://pudding.cool/process/how-to-make-dope-shit-part-2/)
+- [Part 3: Storytelling](https://pudding.cool/process/how-to-make-dope-shit-part-3/)
+
+oder
+- [From idea to data story](https://pudding.cool/process/pivot-continue-down/)
+
 ### Sonstige Projekte
 
 * [Wplace](https://wplace.live/) <br>
 Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment [r/place](https://de.wikipedia.org/wiki/Place_(Reddit)) von Josh Wardle auf Reddit (2017)
+
+
 
