@@ -1,6 +1,6 @@
 Die folgende Liste von Webanwendungen zeigen eine Auswahl von kreativen und unkonventionellen Ideen und Möglichkeiten, mit Design und Interaktion im Web umzugehen.
 
-Die Anwendungen zielen NICHT darauf ab, Euch Vorlagen oder Benchmarks für eure Projektarbeit zu liefern. Die meisten gezeigten Websites liessen sich auch nicht mit eurem Briefing vereinbaren, da die inhaltliche AI-Komponente keine Rolle spielt. Es geht in erster Linie darum, euch ungewöhnliche und spielerische Beispiele erleben zu lassen mit dem Ziel, euch zu inspirieren und eure Kreativität bei der Entwicklung eurer eigenen Applikation anzuregen. Und vielleicht lassen sich da und dort auch Ideen oder Ansätze ableiten.
+Die Anwendungen zielen nicht darauf ab, Euch Vorlagen oder Benchmarks für eure Projektarbeit zu liefern. Die meisten Beispiele liessen sich nicht mit eurem Briefing vereinbaren, da die inhaltliche AI-Komponente keine Rolle spielt. Es geht in erster Linie darum, euch ungewöhnliche und spielerische Beispiele erleben zu lassen mit dem Ziel, euch zu inspirieren und eure Kreativität bei der Entwicklung eurer eigenen Applikation anzuregen. Und vielleicht lassen sich da und dort auch Ideen oder Ansätze ableiten.
 
 ### Spielerische interaktive Websites
 _Quelle: [qodeinteractive.com](https://qodeinteractive.com/magazine/playable-interactive-websites/?utm_source=chatgpt.com)_
