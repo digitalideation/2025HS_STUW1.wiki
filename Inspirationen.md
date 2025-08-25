@@ -30,5 +30,5 @@ Interessantes Beispiel: [Land Lines](https://lines.chromeexperiments.com/)
 ### Sonstige Projekte
 
 * [Wplace](https://wplace.live/) <br>
-Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment **rPlace** von Josh Wardle auf Reddit (2017)
+Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment [r/place](https://de.wikipedia.org/wiki/Place_(Reddit)) von Josh Wardle auf Reddit (2017)
 
