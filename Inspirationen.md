@@ -26,3 +26,9 @@ Bildender Künstler (BRA/NL), gilt als Pionier in Internet Art
 Künstler, Designer und Dozent aus den USA
 
 Interessantes Beispiel: [Land Lines](https://lines.chromeexperiments.com/)
+
+### Sonstige Projekte
+
+* [Wplace](https://wplace.live/) <br>
+Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment **rPlace** von Josh Wardle auf Reddit (2017)
+
