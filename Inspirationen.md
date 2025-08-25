@@ -47,10 +47,12 @@ How to make dope shit…
 oder
 - [From idea to data story](https://pudding.cool/process/pivot-continue-down/)
 
-### Sonstige Projekte
+### Games & kollaborative Webprojekte
 
 * [Wplace](https://wplace.live/) <br>
 Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment [r/place](https://de.wikipedia.org/wiki/Place_(Reddit)) von Josh Wardle auf Reddit (2017)
 
+* [Wordle](https://www.nytimes.com/games/wordle/index.html), Josh Wardle
 
+Web basiertes Textspiel, Internet-Phänomen, fast 5 Milliarden Aufrufe innerhalb eines Jahres. 
 
