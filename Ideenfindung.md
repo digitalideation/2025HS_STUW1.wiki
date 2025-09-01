@@ -32,6 +32,8 @@ Mit der Generierung und Sammlung möglichst vieler Ideen kommt es unweigerlich a
 3. **Gezielte Strategie:** Durch eine Konzentration auf die besten Ideen, können klare Ziele und Richtungen festgelegt werden, was die Umsetzung erleichtert.
 4. **Höhere Erfolgschancen:** Durch die Bewertung und Verfeinerung von Konzepten wird nicht einfach blindlings mit Dartpfeilen geworfen, sondern auf das Bullseye gezielt.
 
+![Tabelle mit Beurteilungsfaktoren](https://www.itonics-innovation.de/hs-fs/hubfs/Website/Blog/Articles%20Corporate%20Blog/0%20-%207-factors-evaluating-innovation-ideas-table.webp?width=1000&height=513&name=0%20-%207-factors-evaluating-innovation-ideas-table.webp)
+
 ## Quellen
 - [10 effektive Methoden zur Ideenfindung um Innovation zu fördern](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Itonics Blog, Lena Kirchberger, September 2023)
 - [Continue, Pivot or Put It Down](https://pudding.cool/process/pivot-continue-down/) (The Pudding’s process to go from idea to data story, Amber Thomas, August 2020)
