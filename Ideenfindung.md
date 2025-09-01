@@ -17,7 +17,7 @@ Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag
 9. [Pyramid Search](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#9.-pyramid-search)
 10. [Ideenkampagnen](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#10.-ideenkampagnen)
 
-## Künstliche Intelligenz (engl. Artificial Intelligence)
+## Generative KI
 
 Als weitere, zunehmend leistungsfähige und zugängliche Methode ist auch die künstliche Intelligenz relevant. Die Sprach-Modelle von Tools wie [ChatGPT](https://chatgpt.com/) (**G**enerative **P**re-trained **T**ransformer) und anderen generativen KI Chatbots werden immer umfangreicher und liefern erstaunliche Ergebnisse im generieren von Inhalten ab. Sie stellen damit eine potente Alternative insbesondere für Inspirationszwecke dar.
 
