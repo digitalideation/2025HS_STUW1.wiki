@@ -54,3 +54,9 @@ Kollaboratives Pixel-Art Projekt basierend auf dem sozialen Webexperiment [r/pla
 * [Wordle](https://www.nytimes.com/games/wordle/index.html), Josh Wardle <br>
 Web basiertes Textspiel, Internet-Phänomen, fast 5 Milliarden Aufrufe innerhalb eines Jahres. 
 
+### Online Tools
+
+* [Coolors](https://coolors.co/) <br>
+Online Farbpaletten-Generator von [Fabrizio Bianchi](https://fabrizio.io/)
+
+
