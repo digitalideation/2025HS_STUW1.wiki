@@ -57,6 +57,6 @@ Web basiertes Textspiel, Internet-Phänomen, fast 5 Milliarden Aufrufe innerhalb
 ### Online Tools
 
 * [Coolors](https://coolors.co/) <br>
-Online Farbpaletten-Generator von [Fabrizio Bianchi](https://fabrizio.io/)
+Online Farbpaletten-Generator vom italienischen Webdesigner und -entwickler [Fabrizio Bianchi](https://fabrizio.io/)
 
 
