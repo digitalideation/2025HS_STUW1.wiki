@@ -51,9 +51,9 @@ Bestandteile Dokumentation:
 
 **Pflicht:**
 
-- Frontend mit einem modernen JavaScript-Framework (Nuxt [Vue]) & CSS-Framwork (TailwindCSS)
+- Frontend mit einem modernen JavaScript-Framework (Nuxt [Vue]) & CSS-Framework (TailwindCSS)
 - Integration einer AI-API
-- Reponsive Design (Desktop & Mobile)
+- Responsive Design (Desktop & Mobile)
 - Deployment (Vercel, Netlify, VPS)
 
 **Optional (je nach Zielsetzung):**
