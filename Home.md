@@ -4,24 +4,28 @@
 
 ### Administratives (alphabetisch)
 
-[Agenda (Google Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
+[Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Modulübersicht Informatik (Miro-Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
+[Leistungsnachweise](/Leistungsnachweise.md)
+
+[Modulübersicht Informatik (Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
+
+[Projektbriefing (Wiki)](/Projektbriefing.md)
 
 ### Ressourcen (alphabetisch)
 
-[10 Tipps für eine gute Projektpräsentation](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view)
+[10 Tipps für eine gute Projektpräsentation (Doc)](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view)
 
-[Design-Inspirationen](/Inspirationen.md)
+[Design-Inspirationen (Wiki)](/Inspirationen.md)
 
-[FreePublicAPIs](https://freepublicapis.com)
+[FreePublicAPIs (Web)](https://freepublicapis.com)
 
-[OpenAI Playground](https://ai.crazy-internet.ch/)
+[OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
 ### SemesterWoche (SW) 1
 
 #### Mittwoch – 17.9.2025
 
-[Folien Kickoff (Google Slides)](https://docs.google.com/presentation/d/1oYnAoOO5SxghmF9BWXxmtLN--OQ9It4EOSNU7M06eCg/edit?usp=sharing)
+[Folien Kickoff (Slides)](https://docs.google.com/presentation/d/1oYnAoOO5SxghmF9BWXxmtLN--OQ9It4EOSNU7M06eCg/edit?usp=sharing)
 
-[Vorstellung Nick (Miro Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)
+[Vorstellung Nick (Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)

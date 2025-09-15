@@ -1,3 +1,5 @@
+# Projektbriefing
+
 ## 🎯 Ziel des Projekts
 
 Im Rahmen des Moduls **Web & Mobile Studio 1** entwickelt ihr ein **eigenständiges Webprojekt**, das:
@@ -101,9 +103,7 @@ Die Termine sind der [Agenda](https://docs.google.com/spreadsheets/d/1SjBKTK1EZb
 
 💡 [10 Tipps für eine gute Projektpräsentation](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view) von Andres
 
----
-
-# Vorgehensweise
+# Vorgehen
 
 ## Ideenfindung und Konzeption
 
