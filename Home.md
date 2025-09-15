@@ -10,7 +10,11 @@
 
 ### Ressourcen (alphabetisch)
 
-[FreePublic APIs](https://freepublicapis.com)
+[10 Tipps für eine gute Projektpräsentation](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view)
+
+[Design-Inspirationen](/Inspirationen.md)
+
+[FreePublicAPIs](https://freepublicapis.com)
 
 [OpenAI Playground](https://ai.crazy-internet.ch/)
 
