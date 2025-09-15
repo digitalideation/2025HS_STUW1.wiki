@@ -8,7 +8,7 @@ _Quelle: [qodeinteractive.com](https://qodeinteractive.com/magazine/playable-int
 * [Tarot-o-bot](https://tarotobot-reboot.illo.tv/prediction/18/) <br>
 Eine Webanwendung von der italienischen Agentur [Illo](illo.tv), die anlässlich ihrem 7-jährigen Jubiläum einen Tarot-Generator gebaut hat, der die Zukunft der kreativen Industrie voraussagen soll.
 
-* [Defeat B.O.C.O.](url) <br>
+* [Defeat B.O.C.O.](https://defeatboco.com/) <br>
 Ein interaktives Projekt der internationalen Beratungsfirma [Fresh Consulting](https://www.freshconsulting.com/) das die Herausforderung von UX-Teams in der Lösungsfindung aufzeigt und illustriert. Verspielt, anregend und schön umgesetzt.
 
 * [It’s ~~not~~ violent](https://itsnotviolent.com/) <br>
