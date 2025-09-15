@@ -1,1 +1,23 @@
-Welcome to the 2025HS_STUW1 wiki!
+# Studio Web & Mobile 1 – 2025 HS
+
+## Quicklinks
+
+### Administratives (alphabetisch)
+
+[Agenda (Google Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
+
+[Modulübersicht Informatik (Miro-Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
+
+### Ressourcen (alphabetisch)
+
+[FreePublic APIs](https://freepublicapis.com)
+
+[OpenAI Playground](https://ai.crazy-internet.ch/)
+
+### SemesterWoche (SW) 1
+
+#### Mittwoch – 17.9.2025
+
+[Folien Kickoff (Google Slides)](https://docs.google.com/presentation/d/1oYnAoOO5SxghmF9BWXxmtLN--OQ9It4EOSNU7M06eCg/edit?usp=sharing)
+
+[Vorstellung Nick (Miro Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)
