@@ -6,7 +6,7 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Leistungsnachweise](/Leistungsnachweise.md)
+[Leistungsnachweise (Wiki)](/Leistungsnachweise.md)
 
 [Modulübersicht Informatik (Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
 
@@ -28,6 +28,6 @@
 
 [Folien Kickoff (Slides)](https://docs.google.com/presentation/d/1oYnAoOO5SxghmF9BWXxmtLN--OQ9It4EOSNU7M06eCg/edit?usp=sharing)
 
-[Folien Kickoff Technik (Slides)](https://docs.google.com/presentation/d/18nT_X2Qpre40QN8-vYksG3RbbEPYhupvw0Zfscij-QQ/edit?usp=sharing)
+[Folien Kickoff Informatik (Slides)](https://docs.google.com/presentation/d/18nT_X2Qpre40QN8-vYksG3RbbEPYhupvw0Zfscij-QQ/edit?usp=sharing)
 
 [Vorstellung Nick (Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)
