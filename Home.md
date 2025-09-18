@@ -16,7 +16,7 @@
 
 [10 Tipps für eine gute Projektpräsentation (Doc)](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view)
 
-[Design-Inspirationen (Wiki)](/Inspirationen.md)
+[Design-Inspirationen (Wiki)](/(https://github.com/digitalideation/2025HS_STUW1/wiki/Inspirationen))
 
 [FreePublicAPIs (Web)](https://freepublicapis.com)
 
