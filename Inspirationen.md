@@ -63,3 +63,8 @@ oder
 
 - [Coolors](https://coolors.co/) <br>
   Online Farbpaletten-Generator vom italienischen Webdesigner und -entwickler [Fabrizio Bianchi](https://fabrizio.io/)
+
+### AI Playground (Google Labs)
+
+- [Experiments](https://labs.google/experiments?category=play) <br>
+Tools for anyone to create, learn, develop and play with the future of AI
