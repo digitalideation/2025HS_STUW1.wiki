@@ -6,11 +6,11 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Leistungsnachweise (Wiki)](/Leistungsnachweise)
+[Leistungsnachweise (Wiki)](Leistungsnachweise)
 
 [Modulübersicht Informatik (Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
 
-[Projektbriefing (Wiki)](/Projektbriefing)
+[Projektbriefing (Wiki)](Projektbriefing)
 
 ### Ressourcen (alphabetisch)
 
