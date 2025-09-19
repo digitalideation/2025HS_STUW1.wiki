@@ -1,8 +1,12 @@
 # Leistungsnachweise
 
-- Funktionierendes MVP (online)
-- Design Files (Figma)
-- Projektdokumentation
-- 3 Präsentation
+- Konzept (20 %)
+- MVP (50 %)
 
-Details zu Leistungsnachweisen werden hier hinzugefügt.
+  - Design
+  - Technik
+
+- 3 Präsentationen (30 %)
+  - Konzeptpräsentation
+  - Zwischenpräsentation
+  - Abschlusspräsentation
