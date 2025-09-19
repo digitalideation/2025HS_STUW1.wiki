@@ -8,7 +8,7 @@
 
 ### Results
 
-[Intro Workshop](../images/intro-workshop-result.jpg "Intro Workshop")
+[Intro Workshop](/images/intro-workshop-result.jpg "Intro Workshop")
 
 ## Intro
 
