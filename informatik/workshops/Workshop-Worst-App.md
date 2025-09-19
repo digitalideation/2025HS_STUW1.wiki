@@ -8,7 +8,7 @@
 
 ### Results
 
-[Soulmate](../../images/soulmate.jpg "Soulmate")
+[Soulmate](images/soulmate.jpg "Soulmate")
 
 ## Ablauf
 
