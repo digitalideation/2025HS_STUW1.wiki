@@ -6,11 +6,11 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Leistungsnachweise (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Leistungsnachweise.md)
+[Leistungsnachweise (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Leistungsnachweise)
 
 [Modulübersicht Informatik (Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
 
-[Projektbriefing (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Projektbriefing.md)
+[Projektbriefing (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Projektbriefing)
 
 ### Ressourcen (alphabetisch)
 
