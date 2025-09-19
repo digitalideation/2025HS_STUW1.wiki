@@ -20,6 +20,8 @@
 
 [FreePublicAPIs (Web)](https://freepublicapis.com)
 
+[Google Experiments (Web)](https://labs.google/experiments)
+
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
 ### SemesterWoche (SW) 1
