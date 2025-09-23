@@ -6,6 +6,8 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
+[Konzept Informatik](Konzept_Informatik.md)
+
 [Leistungsnachweise (Wiki)](Leistungsnachweise)
 
 [Modulübersicht Informatik (Board)](https://miro.com/app/board/uXjVJSF8Ops=/)
@@ -16,15 +18,20 @@
 
 [10 Tipps für eine gute Projektpräsentation (Doc)](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view)
 
-[Design-Inspirationen (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Inspirationen)
-
 [FreePublicAPIs (Web)](https://freepublicapis.com)
 
 [Google Experiments (Web)](https://labs.google/experiments)
 
+[Inspirationen Design (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Inspirationen)
+
+[Inspirationen Informatik (Wiki)](Inspirationen_Informatik.md)
+
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
-### SemesterWoche (SW) 1
+## Inhalte nach Semesterwochen
+
+<details>
+<summary><strong>📅 SW 1</strong></summary>
 
 #### Mittwoch – 17.9.2025
 
@@ -43,3 +50,21 @@
 [Folien Methodologien & Prozesse (Slides)](https://docs.google.com/presentation/d/1bqQV7--b4qz_RsWzPaDEt_bt_UDbHSMWZFfiIxobSHI/edit?usp=sharing)
 
 [Methoden & Tools zur Ideenfindung (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Ideenfindung)
+
+</details>
+
+</br>
+<details>
+<summary><strong>📅 SW 2</strong></summary>
+
+#### Mittwoch – 23.9.2025
+
+[Input Einführung Frameworks & Nuxt (Slides)](https://docs.google.com/presentation/d/1GuT68pZ5bpfXSNXOF-7fRoym1LZlXSnlJy5UX0rJH3k/edit?usp=sharing)
+
+[Input Tooling (Slides)](https://docs.google.com/presentation/d/1CnmRwdsKX-P6QTxXilcFPyz4Kt7KBd10ffViv298ods/edit?usp=drive_link)
+
+[Input Datenquellen (Slides)](https://docs.google.com/presentation/d/1K7I7bZHwim9QPEU2TVYL_x-kaw6-wh5Kd3OCUT1p3YY/edit?usp=drive_link)
+
+[Konzept Informatik (Wiki)](Konzept_Informatik.md)
+
+</details>
