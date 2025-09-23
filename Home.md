@@ -24,7 +24,7 @@
 
 [Inspirationen Design (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Inspirationen)
 
-[Inspirationen Informatik (Wiki)](Inspirationen_Informatik.md)
+[Inspirationen Informatik (Wiki)](https://github.com/digitalideation/2025HS_STUW1/wiki/Inspirationen_Informatik.md)
 
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
