@@ -6,7 +6,7 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Konzept Informatik](Konzept_Informatik.md)
+[Konzept Informatik](Konzept_Informatik)
 
 [Leistungsnachweise (Wiki)](Leistungsnachweise)
 
@@ -65,6 +65,6 @@
 
 [Input Datenquellen (Slides)](https://docs.google.com/presentation/d/1K7I7bZHwim9QPEU2TVYL_x-kaw6-wh5Kd3OCUT1p3YY/edit?usp=drive_link)
 
-[Konzept Informatik (Wiki)](Konzept_Informatik.md)
+[Konzept Informatik (Wiki)](Konzept_Informatik)
 
 </details>

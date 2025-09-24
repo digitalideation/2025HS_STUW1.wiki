@@ -19,7 +19,6 @@ Dies sind mögliche Inhalte für das technische Konzept / die technische Dokumen
 - Architektur (Frontend/Backend, Client/Server, etc.)
 - Technologie-Stack (Frameworks, Datenbank, Hosting)
 - Datenmodell (z. B. ER-Diagramm, JSON-Schema)
-- Mockups oder Wireframes
 
 ### 4. Implementierung
 
@@ -31,8 +30,7 @@ Dies sind mögliche Inhalte für das technische Konzept / die technische Dokumen
 - Vorgehen beim Testen (Unit Tests, E2E-Test)
 - Beispielhafte Testfälle
 
-### 6. Deployment & Wartung _(optional, aber empfehlenswert)_
+### 6. Deployment & Wartung
 
 - Hosting (z. B. Vercel, Netlify, eigener Server)
-- Continuous Deployment und Updates
 - Bekannte Einschränkungen & mögliche nächste Schritte
