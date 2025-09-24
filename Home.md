@@ -28,6 +28,8 @@
 
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
+[There's an AI for that (Web)](https://theresanaiforthat.com/)
+
 ## Inhalte nach Semesterwochen
 
 <details>
