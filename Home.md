@@ -70,3 +70,11 @@
 [Konzept Informatik (Wiki)](Konzept_Informatik)
 
 </details>
+</br>
+
+<details>
+<summary><strong>📅 SW 3</strong></summary>
+
+#### Donnerstag – 02.10.2025
+
+[Input Projektmanagement Modelle & Frameworks (Slides)](https://docs.google.com/presentation/d/15EcNS5UFxVxZl4-vIM24Qv1mvB3AmZU61nNuhAHzuBw/edit?usp=sharing)
