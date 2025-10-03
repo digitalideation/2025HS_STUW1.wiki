@@ -30,6 +30,8 @@
 
 [There's an AI for that (Web)](https://theresanaiforthat.com/)
 
+[Vue Tutorial (Web)](https://vuejs.org/tutorial/#step-1)
+
 ## Inhalte nach Semesterwochen
 
 <details>
@@ -74,6 +76,12 @@
 
 <details>
 <summary><strong>📅 SW 3</strong></summary>
+
+#### Mittwoch – 01.10.2025
+
+[Vue Tutorial (Web)](https://vuejs.org/tutorial/#step-1)
+
+[Repo Basic Todo-List (Repo)](https://github.com/nickschnee/25HS-STUW1-NUXT-TODO)
 
 #### Donnerstag – 02.10.2025
 
