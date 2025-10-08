@@ -86,3 +86,12 @@
 #### Donnerstag – 02.10.2025
 
 [Input Projektmanagement Modelle & Frameworks (Slides)](https://docs.google.com/presentation/d/15EcNS5UFxVxZl4-vIM24Qv1mvB3AmZU61nNuhAHzuBw/edit?usp=sharing)
+
+<details>
+<summary><strong>📅 SW 4</strong></summary>
+
+#### Mittwoch – 8.10.2025
+
+[Workshop Agile (Slides)](https://docs.google.com/presentation/d/1-jwqd4E6qnihxYRNrZOi_TP71vWdL0l83EbFq7joZfM/edit?usp=sharing)
+
+#### Donnerstag – 9.10.2025
