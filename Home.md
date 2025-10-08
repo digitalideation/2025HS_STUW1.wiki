@@ -87,6 +87,9 @@
 
 [Input Projektmanagement Modelle & Frameworks (Slides)](https://docs.google.com/presentation/d/15EcNS5UFxVxZl4-vIM24Qv1mvB3AmZU61nNuhAHzuBw/edit?usp=sharing)
 
+</details>
+</br>
+
 <details>
 <summary><strong>📅 SW 4</strong></summary>
 
