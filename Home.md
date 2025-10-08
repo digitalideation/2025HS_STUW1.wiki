@@ -6,7 +6,7 @@
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
-[Konzept Informatik](Konzept_Informatik)
+[Konzept Informatik (Wiki)](Konzept_Informatik)
 
 [Leistungsnachweise (Wiki)](Leistungsnachweise)
 
