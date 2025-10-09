@@ -5,7 +5,7 @@
 Das *Low Tech Magazine* publiziert Artikel über nachhaltige Technologien, Energieeffizienz und kritischen Umgang mit High-Tech.
 Ziel des Website-Redesigns ist es, diese Werte im digitalen Auftritt klarer zu vermitteln und das Leseerlebnis zu verbessern.
 
-Das neue Konzept soll eine **kohärente Verbindung zwischen Inhalt, Gestaltung und technischer Umsetzung** schaffen.
+Das neue Design soll eine **kohärente Verbindung zwischen Inhalt, Gestaltung und technischer Umsetzung** schaffen.
 
 ---
 
