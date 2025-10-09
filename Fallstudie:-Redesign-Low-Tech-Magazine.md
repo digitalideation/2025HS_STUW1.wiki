@@ -1,4 +1,4 @@
-# 🌿 Beispielkonzept: Redesign *Low Tech Magazine*
+# 🌿 Konzept: Redesign *Low Tech Magazine*
 
 ## 1. Projektziel
 
