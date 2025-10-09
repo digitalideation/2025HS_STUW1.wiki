@@ -1,30 +1,74 @@
-## Ausgangslage
-Das Low Tech Magazine ist ein Online-Magazin, das sich mit nachhaltiger Technik, ressourcenschonendem Leben und kritischem Umgang mit High-Tech beschäftigt. Eure Aufgabe: Ihr konzipiert ein Redesign der Website, das die Werte und Inhalte des Magazins sichtbar und erlebbar macht.
+# 🌿 Beispielkonzept: Redesign *Low Tech Magazine*
 
-## Aufgabe
-Arbeitet in Teams und entwickelt in 1,5 Stunden ein Konzept für ein Website-Redesign. Am Ende stellt ihr eure Ergebnisse in einem 3–5-minütigen Pitch vor.
+## 1. Projektziel
 
-## Leitfragen für euer Konzept
+Das *Low Tech Magazine* publiziert Artikel über nachhaltige Technologien, Energieeffizienz und kritischen Umgang mit High-Tech.
+Ziel des Website-Redesigns ist es, diese Werte im digitalen Auftritt klarer zu vermitteln und das Leseerlebnis zu verbessern.
 
-* **Zielgruppe:** Wer nutzt das Magazin? Was sind ihre wichtigsten Bedürfnisse?
-* **Ziele der Website:** Welche Funktionen sind zentral? (Lesen, Archiv nutzen, Inhalte teilen, Spenden ...) 
-* **Content-Strategie:** Welche Inhalte sollen prominent platziert werden? Wie strukturiert ihr Startseite, Artikel und evtl. Archiv?
-* **Designprinzipien:** Wie kann das Design die Werte «Low Tech», Nachhaltigkeit und Einfachheit widerspiegeln? Welche visuellen oder funktionalen Entscheidungen unterstreichen das?
+Das neue Konzept soll eine **kohärente Verbindung zwischen Inhalt, Gestaltung und technischer Umsetzung** schaffen.
 
-## Methoden & Deliverables
+---
 
-* **Wireframes:** Skizziert Startseite, Artikelansicht und eine weitere Kernseite (z. B. Archiv, About). 
-* **Designprinzipien:** Schlagt 3–5 Prinzipien vor (z. B. minimalistisch, ressourcenschonend, barrierefrei).
-* **Kurze Präsentation:** Wer ist die Zielgruppe? Was sind die wichtigsten Funktionen? Wie sieht euer Seitenaufbau aus?
+## 2. Zielgruppen
 
-## Rahmenbedingungen
-* **Arbeitszeit:** 1,5 Stunden (inkl. Vorbereitungszeit für den Pitch).
-* **Präsentation:** 3–5 Minuten pro Team (max. 1–2 Poster/Slides/Skizzen).
+| Zielgruppe | Motivation | Nutzungsszenario |
+|-------------|-------------|------------------|
+| Nachhaltigkeitsinteressierte | Wollen praktische und verständliche Informationen | Lesen Artikel, teilen Inhalte |
+| Studierende / Fachleute aus Design & Technik | Suchen Inspiration für nachhaltige Digitalstrategien | Analysieren Struktur & Umsetzung |
+| Allgemein Interessierte | Möchten sich kritisch mit Technik auseinandersetzen | Entdecken neue Perspektiven |
 
-Keine detaillierten Designs nötig – Fokus liegt auf Idee, Struktur und Prinzipien.
+---
 
-## Hinweis
-**Ziel ist nicht Perfektion, sondern ein schnelles, kreatives Konzept, das die Werte des Magazins überzeugend übersetzt.**
+## 3. Kommunikationsziele
 
-Nach eurer Präsentation vergleichen wir eure Konzepte mit der realen Umsetzung der Website. Dort werdet ihr sehen, welche ungewöhnlichen, aber konsequenten Designentscheidungen die Gestalter:innen getroffen haben.
+1. Die Website soll den nachhaltigen, reflektierten Charakter des Magazins transportieren.  
+2. Sie soll den Fokus auf Inhalte und Lesbarkeit legen und nicht vom Text ablenken.  
+3. Sie soll eine bewusste Haltung zur digitalen Ökologie sichtbar machen.  
+4. Sie soll in Struktur und Navigation Orientierung bieten.  
 
+---
+
+## 4. Inhaltliche Schwerpunkte
+
+- **Startseite:** Einstieg in die Themenwelt, vermittelt den Charakter des Magazins.  
+- **Artikel:** Herzstück der Website: informativ, ruhig, zugänglich.  
+- **Archiv / Themen:** Zugang zu älteren Beiträgen, thematische Orientierung.  
+- **Über uns:** Vermittelt Mission, Haltung und Hintergrund.  
+- **Unterstützen / Spenden:** Möglichkeit, das Projekt zu fördern.  
+
+---
+
+## 5. Funktionale Anforderungen
+
+- Angenehmes Leseerlebnis auf allen Geräten.  
+- Intuitive Navigation und einfache Orientierung.  
+- Sichtbare Verbindung zur inhaltlichen Mission des Magazins.  
+- Möglichkeit, auch mit reduzierten technischen Mitteln zu funktionieren.  
+
+---
+
+## 6. Tonalität & Atmosphäre
+
+Die Website soll:
+- authentisch und glaubwürdig wirken,  
+- ruhig, unaufgeregt und konzentriert,  
+- technikkritisch, aber nicht technikfeindlich.  
+
+---
+
+## 7. Designstrategie (offene Leitlinien)
+
+- Wie kann Gestaltung Nachhaltigkeit ausdrücken, ohne plakativ zu sein?  
+- Wie viel «Digitalität» braucht eine Low-Tech-Plattform überhaupt?  
+- Welche Mittel können Reduktion und Bewusstheit transportieren?  
+- Wie kann Typografie, Farbe oder Bildsprache Haltung zeigen?  
+
+---
+
+## 8. Kernfragen für das Konzept
+
+1. Welche **Werte** des Magazins sollen im Design spürbar werden?  
+2. Wie können **Inhalte strukturiert** werden, um Lesende zu leiten?  
+3. Welche **Gestaltungsprinzipien** unterstützen das Ziel der Einfachheit?  
+4. Welche **technischen Entscheidungen** tragen zur Glaubwürdigkeit bei?  
+5. Wie könnte man das Thema **Nachhaltigkeit im digitalen Raum** sichtbar machen?  
