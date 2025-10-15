@@ -98,3 +98,20 @@
 [Workshop Agile (Slides)](https://docs.google.com/presentation/d/1-jwqd4E6qnihxYRNrZOi_TP71vWdL0l83EbFq7joZfM/edit?usp=sharing)
 
 #### Donnerstag – 9.10.2025
+
+</details>
+</br>
+
+<details>
+<summary><strong>📅 SW 5</strong></summary>
+
+#### Mittwoch – 15.10.2025
+
+[Crashkurs Datenbanken](https://docs.google.com/presentation/d/12E9Mi7tVeNxzrlCm7UL9cJIKEbCsFJ_3fVTiZygLLvo/edit?usp=sharing)
+
+[Scripts Setup SQLite](informatik/sqlite)
+
+#### Donnerstag – 16.10.2025
+
+</details>
+</br>
