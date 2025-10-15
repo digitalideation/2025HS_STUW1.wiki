@@ -28,6 +28,10 @@
 
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
+[SQL Tutorial W3 (Web)](https://www.w3schools.com/sql/)
+
+[SQL Tutorial Game (Web)](https://sql-island.informatik.uni-kl.de/)
+
 [There's an AI for that (Web)](https://theresanaiforthat.com/)
 
 [Vue Tutorial (Web)](https://vuejs.org/tutorial/#step-1)
@@ -107,9 +111,13 @@
 
 #### Mittwoch – 15.10.2025
 
-[Crashkurs Datenbanken](https://docs.google.com/presentation/d/12E9Mi7tVeNxzrlCm7UL9cJIKEbCsFJ_3fVTiZygLLvo/edit?usp=sharing)
+[Crashkurs Datenbanken (Slides)](https://docs.google.com/presentation/d/12E9Mi7tVeNxzrlCm7UL9cJIKEbCsFJ_3fVTiZygLLvo/edit?usp=sharing)
 
-[Scripts Setup SQLite](sqlite)
+[Scripts Setup SQLite (Wiki)](sqlite)
+
+[SQL Tutorial W3 (Web)](https://www.w3schools.com/sql/)
+
+[SQL Tutorial Game (Web)](https://sql-island.informatik.uni-kl.de/)
 
 #### Donnerstag – 16.10.2025
 

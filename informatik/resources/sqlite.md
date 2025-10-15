@@ -4,6 +4,8 @@
 
 ### CLI Installation
 
+#### Mac
+
 ```bash
 # Installation (macOS):
 brew install sqlite
@@ -21,6 +23,22 @@ sqlite3 app.db
 SELECT * FROM users;
 .quit
 ```
+
+#### Windows
+
+1. Gehe auf [https://sqlite.org/download.html](https://sqlite.org/download.html) und lade `sqlite-tools-win-arm64-3500400.zip` (oder so ähnlich) (wichtig: tools) herunter
+
+2. Extrahiere die ZIP Datei und verschiebe den Ordner auf `C:\sqlite`
+
+3. Füge SQLite zum System Path hinzu
+
+- Press Win + R, type sysdm.cpl and hit Enter.
+- Go to the Advanced tab → click Environment Variables…
+- In the “System variables” section, find and select Path, then click Edit.
+- Click New, then add the path to your SQLite folder, e.g.:`C:\sqlite`
+- Click OK on all windows to save.
+
+4. Teste die Installation mit `sqlite3`(kein Fehler = gut)
 
 ### DBeaver
 
