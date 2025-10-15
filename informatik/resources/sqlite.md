@@ -22,6 +22,12 @@ SELECT * FROM users;
 .quit
 ```
 
+### DBeaver
+
+Free Open-Source Database Management Tool
+
+[Download DBeaver (Windows / Mac / Linux)](https://dbeaver.io/download/)
+
 ## Tabellen aufsetzen
 
 ### Datenbankschema importieren
