@@ -109,7 +109,7 @@
 
 [Crashkurs Datenbanken](https://docs.google.com/presentation/d/12E9Mi7tVeNxzrlCm7UL9cJIKEbCsFJ_3fVTiZygLLvo/edit?usp=sharing)
 
-[Scripts Setup SQLite](informatik/sqlite)
+[Scripts Setup SQLite](sqlite)
 
 #### Donnerstag – 16.10.2025
 
