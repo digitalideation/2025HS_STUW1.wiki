@@ -121,5 +121,7 @@
 
 #### Donnerstag – 16.10.2025
 
+[Design System (Slides)](https://docs.google.com/presentation/d/1PByCHEIFcfs6K_Q--9rPAxI1JWXavM2KWIuNU6d7DA0/edit?usp=sharing)
+
 </details>
 </br>
