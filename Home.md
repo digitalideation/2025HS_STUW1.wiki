@@ -125,3 +125,17 @@
 
 </details>
 </br>
+
+<details>
+<summary><strong>📅 SW 6</strong></summary>
+
+#### Mittwoch – 22.10.2025
+
+[Supabase Einführung (Slides)](https://docs.google.com/presentation/d/1VzaeCR_JQaP07y24gOSa0C25YC8pVKok4qsCuTKejBM/edit?usp=sharing)
+
+[Supabase mit Node (Wiki)](supabase)
+
+#### Donnerstag – 23.10.2025
+
+</details>
+</br>

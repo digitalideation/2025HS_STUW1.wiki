@@ -32,13 +32,13 @@ SELECT * FROM users;
 
 3. Füge SQLite zum System Path hinzu
 
-- Press Win + R, type sysdm.cpl and hit Enter.
+- Press Win + R, type `sysdm.cpl` and hit Enter.
 - Go to the Advanced tab → click Environment Variables…
 - In the “System variables” section, find and select Path, then click Edit.
 - Click New, then add the path to your SQLite folder, e.g.:`C:\sqlite`
 - Click OK on all windows to save.
 
-4. Teste die Installation mit `sqlite3`(kein Fehler = gut)
+4. Teste die Installation im Terminal mit `sqlite3`(kein Fehler = gut).Falls weiterhin Fehler auftreten, Terminal oder PC neu starten.
 
 ### DBeaver
 
