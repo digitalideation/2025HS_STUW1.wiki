@@ -137,5 +137,21 @@
 
 #### Donnerstag – 23.10.2025
 
+Keine Unterlagen
+
+</details>
+</br>
+
+<details>
+<summary><strong>📅 SW 7</strong></summary>
+
+#### Mittwoch – 29.10.2025
+
+Keine Unterlagen / Selbststudium
+
+#### Donnerstag – 30.10.2025
+
+[Supabase Auth (Wiki)](supabase-auth)
+
 </details>
 </br>
