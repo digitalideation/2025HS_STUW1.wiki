@@ -40,12 +40,39 @@ Log Out
 await supabase.auth.signOut();
 ```
 
-## Authentication Client & Server
+## Authentication Concepts
+
+### JSON Web Token
+
+[https://www.jwt.io/](https://www.jwt.io/)
+
+JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.
+
+Although JWTs can be encrypted to also provide secrecy between parties, we will focus on signed tokens. Signed tokens can verify the integrity of the claims contained within it, while encrypted tokens hide those claims from other parties. When tokens are signed using public/private key pairs, the signature also certifies that only the party holding the private key is the one that signed it.
+
+**Authorization:** This is the most common scenario for using JWT. Once the user is logged in, each subsequent request will include the JWT, allowing the user to access routes, services, and resources that are permitted with that token. Single Sign On is a feature that widely uses JWT nowadays because of its small overhead and its ability to be easily used across different domains.
+
+### Auth Flow
 
 - Client Side
 - Server Side
 
-## SQL
+```
+Client tries to add comment
+↓
+Supabase client sends request with JWT in Authorization header
+↓
+Supabase server validates JWT signature
+↓
+Database RLS checks policy: auth.uid() = user_id
+↓
+If valid: Allow ✅
+If invalid/expired/missing: Reject ❌
+```
+
+### Auth Experiment
+
+#### SQL
 
 ```sql
 -- Create a comments table
@@ -78,22 +105,7 @@ CREATE POLICY "Users can update own comments"
   USING (auth.uid() = user_id);
 ```
 
-## Auth Flow
-
-```
-Client tries to add comment
-↓
-Supabase client sends request with JWT in Authorization header
-↓
-Supabase server validates JWT signature
-↓
-Database RLS checks policy: auth.uid() = user_id
-↓
-If valid: Allow ✅
-If invalid/expired/missing: Reject ❌
-```
-
-## Experiment
+#### Try to manipulate DB
 
 1. Log in and open DevTools
 2. In Console, type:

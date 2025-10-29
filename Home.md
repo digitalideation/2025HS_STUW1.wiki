@@ -151,6 +151,8 @@ Keine Unterlagen / Selbststudium
 
 #### Donnerstag – 30.10.2025
 
+[Supabase Auth (Slides)](https://docs.google.com/presentation/d/1GZaIb8n_CL9JMnr8mjgRjyfvltTxDAfHF7tw1jSIZz0/edit?usp=sharing)
+
 [Supabase Auth (Wiki)](supabase-auth)
 
 </details>
