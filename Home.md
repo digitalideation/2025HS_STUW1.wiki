@@ -135,6 +135,8 @@
 
 [Supabase mit Node (Wiki)](supabase)
 
+[Supabase Demo Todo-Liste ohne Authentication, mit Backend-API-Routes (Repo)](https://github.com/digitalideation/stuw1-demo-todo-separated-concerns)
+
 #### Donnerstag – 23.10.2025
 
 Keine Unterlagen
@@ -154,6 +156,18 @@ Keine Unterlagen / Selbststudium
 [Supabase Auth (Slides)](https://docs.google.com/presentation/d/1GZaIb8n_CL9JMnr8mjgRjyfvltTxDAfHF7tw1jSIZz0/edit?usp=sharing)
 
 [Supabase Auth (Wiki)](supabase-auth)
+
+[Supabase Demo Todo-Liste mit Authentication und Frontend-Library (Repo)](https://github.com/digitalideation/stuw1-demo-todo-with-login)
+
+</details>
+</br>
+
+<details>
+<summary><strong>📅 SW 8</strong></summary>
+
+#### Mittwoch – 5.11.2025
+
+#### Donnerstag – 6.11.2025
 
 </details>
 </br>
