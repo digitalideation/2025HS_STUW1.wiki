@@ -28,6 +28,10 @@
 
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
 
+[Supabase Demo Todo-Liste ohne Authentication, mit Backend-API-Routes (Repo)](https://github.com/digitalideation/stuw1-demo-todo-separated-concerns)
+
+[Supabase Demo Todo-Liste mit Authentication und Frontend-Library (Repo)](https://github.com/digitalideation/stuw1-demo-todo-with-login)
+
 [SQL Tutorial W3 (Web)](https://www.w3schools.com/sql/)
 
 [SQL Tutorial Game (Web)](https://sql-island.informatik.uni-kl.de/)
