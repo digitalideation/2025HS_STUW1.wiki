@@ -112,9 +112,9 @@ Je nach Design ändern sich die Verhältnisse pro Device. Mit den Media Queries 
 
 **Beispiel**<br>
 `@media only screen and (max-width: 600px) {`<br>
-  `column {`<br>
-    `width: 50%;`<br>
-  `}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`column {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width: 50%;`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
 `}`
 
 ![Media Queries](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f08e90e78fc007d7c13b7_media-queries.svg)
