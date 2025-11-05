@@ -25,7 +25,7 @@ Informatik
 
 ## Formelle Anforderungen
 
-- Zeitrahmen: 15 Minuten Präsentation, 10 Minuten Diskussion, 5 Minuten Pause
+- Zeitrahmen: 15 Minuten Präsentation, 10 Minuten Diskussion & Feedback, 5 Minuten Pause
 
 ## Bewertungskriterien
 
