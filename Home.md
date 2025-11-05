@@ -4,6 +4,8 @@
 
 ### Administratives (alphabetisch)
 
+[Anforderungen Konzeptpräsentationen (Wiki)](Konzeptpraesentation)
+
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)
 
 [Konzept Informatik (Wiki)](Konzept_Informatik)
@@ -27,6 +29,8 @@
 [Inspirationen Informatik (Wiki)](Inspirationen_Informatik)
 
 [OpenAI Playground (Web)](https://ai.crazy-internet.ch/)
+
+[Supabase Demo Full (Repo)](https://github.com/digitalideation/stuw1-demo-full)
 
 [Supabase Demo Todo-Liste ohne Authentication, mit Backend-API-Routes (Repo)](https://github.com/digitalideation/stuw1-demo-todo-separated-concerns)
 
@@ -170,6 +174,10 @@ Keine Unterlagen / Selbststudium
 <summary><strong>📅 SW 8</strong></summary>
 
 #### Mittwoch – 5.11.2025
+
+[Anforderungen Konzeptpräsentationen (Wiki)](Konzeptpraesentation)
+
+[Supabase Demo Full (Repo)](https://github.com/digitalideation/stuw1-demo-full)
 
 #### Donnerstag – 6.11.2025
 
