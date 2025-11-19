@@ -175,11 +175,37 @@ Keine Unterlagen / Selbststudium
 
 #### Mittwoch – 5.11.2025
 
-[Anforderungen Konzeptpräsentationen (Wiki)](Konzeptpraesentation)
+[Anforderungen Zwischenpräsentationen (Wiki)](Zwischenpraesentation)
 
 [Supabase Demo Full (Repo)](https://github.com/digitalideation/stuw1-demo-full)
 
 #### Donnerstag – 6.11.2025
+
+[Responsive Webdesign](Responsive-Webdesign)
+
+</details>
+</br>
+
+<details>
+<summary><strong>📅 SW 9</strong></summary>
+
+#### Mittwoch – 12.11.2025
+
+Zwischenpräsentationen!
+
+#### Donnerstag – 13.11.2025
+
+</details>
+</br>
+
+<details>
+<summary><strong>📅 SW 10</strong></summary>
+
+#### Mittwoch – 19.11.2025
+
+[Hosting, Domains & Branching (Slides)](https://docs.google.com/presentation/d/1601KO-0Xnh7QAxEW-K_q9YiGNuXzJJswfHD4USRCYjI/edit?usp=sharing)
+
+#### Donnerstag – 20.11.2025
 
 </details>
 </br>

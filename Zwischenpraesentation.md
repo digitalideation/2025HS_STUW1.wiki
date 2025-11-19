@@ -1,6 +1,6 @@
-# Anforderungen Konzeptpräsentation
+# Anforderungen Zwischenpräsentationen
 
-Betrifft die Konzeptpräsentationen vom 12.11.2025
+Betrifft die Zwischenpräsentationenen vom 12.11.2025
 
 ## Inhaltliche Anforderungen
 
