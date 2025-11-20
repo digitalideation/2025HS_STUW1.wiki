@@ -181,7 +181,7 @@ Keine Unterlagen / Selbststudium
 
 #### Donnerstag – 6.11.2025
 
-[Responsive Webdesign](Responsive-Webdesign)
+[Responsive Webdesign (Wiki)](Responsive-Webdesign)
 
 </details>
 </br>
@@ -195,6 +195,8 @@ Zwischenpräsentationen!
 
 #### Donnerstag – 13.11.2025
 
+[UX/Usability/Accessability (Slides)](https://docs.google.com/presentation/d/1iPEgdi0I1Emw0Ft5AcsoiLnWmkX4H4ZqwTcQhQZaXeU/edit?usp=sharing)
+
 </details>
 </br>
 
@@ -206,6 +208,8 @@ Zwischenpräsentationen!
 [Hosting, Domains & Branching (Slides)](https://docs.google.com/presentation/d/1601KO-0Xnh7QAxEW-K_q9YiGNuXzJJswfHD4USRCYjI/edit?usp=sharing)
 
 #### Donnerstag – 20.11.2025
+
+[Motion Design Basics (Slides)](https://docs.google.com/presentation/d/1DG2wwGuOFIeOhfvwQC5J5y_k5Mo3o0HQJR3EZUa0fzg/edit?usp=sharing)
 
 </details>
 </br>
