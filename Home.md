@@ -4,6 +4,8 @@
 
 ### Administratives (alphabetisch)
 
+[Abgabemodalitäten (Wiki)](Abgabe)
+
 [Anforderungen Zwischenpräsentationen (Wiki)](Zwischenpraesentation)
 
 [Agenda (Sheet)](https://docs.google.com/spreadsheets/d/1SjBKTK1EZbWSPD_4dK5UMWwOf0zaK-Fu8CpXz4QtFxQ/edit?gid=0#gid=0)

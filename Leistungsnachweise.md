@@ -1,6 +1,8 @@
 # Leistungsnachweise
 
-- Konzept (20 %)
+Für Infos zur Abgabe, siehe [Abgabemodalitäten (Wiki)](Abgabe)
+
+- Projektdokumentation (20 %)
 - MVP (50 %)
 
   - Design
