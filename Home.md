@@ -215,7 +215,7 @@ Zwischenpräsentationen!
 </br>
 
 <details>
-<summary><strong>📅 SW 10</strong></summary>
+<summary><strong>📅 SW 11</strong></summary>
 
 #### Mittwoch – 26.11.2025
 
