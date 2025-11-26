@@ -213,3 +213,15 @@ Zwischenpräsentationen!
 
 </details>
 </br>
+
+<details>
+<summary><strong>📅 SW 10</strong></summary>
+
+#### Mittwoch – 26.11.2025
+
+[Telegram Bots (Wiki)](https://github.com/digitalideation/stuw1-telegram-bots/tree/main)
+
+#### Donnerstag – 27.11.2025
+
+</details>
+</br>
