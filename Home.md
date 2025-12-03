@@ -227,3 +227,21 @@ Zwischenpräsentationen!
 
 </details>
 </br>
+
+<details>
+<summary><strong>📅 SW 12</strong></summary>
+
+#### Mittwoch – 3.12.2025
+
+Der Unterricht findet am Freitag statt.
+
+#### Donnerstag – 27.11.2025
+
+#### Freitag – 5.12.2025
+
+[Nuxt Deployment (Slides)](https://docs.google.com/presentation/d/1yVmFqRgWP01I3FzST9euUanhL1tI-mkP/edit?usp=sharing&ouid=108547545187760953630&rtpof=true&sd=true)
+
+[Cloud & AWS (Slides)](https://docs.google.com/presentation/d/1UYmzTP5-PvaSSiVmnL0idsolj6XCn0aH/edit?usp=sharing&ouid=108547545187760953630&rtpof=true&sd=true)
+
+</details>
+</br>
