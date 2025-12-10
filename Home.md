@@ -243,3 +243,15 @@ Zwischenpräsentationen!
 
 </details>
 </br>
+
+<details>
+<summary><strong>📅 SW 13</strong></summary>
+
+#### Mittwoch – 10.12.2025
+
+[Website Analytics](https://docs.google.com/presentation/d/1QyAkhXPED_fyJvy4m0xCnpuJFwDFObbADxzBO7HWubA/edit?usp=sharing)
+
+#### Donnerstag – 11.12.2025
+
+</details>
+</br>
